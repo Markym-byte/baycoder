@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gtrack Login</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="logo-reveal">
+  <img src="./img/logo.png" alt="Gtrack Logo">
+</div>
+  <header>
+    <div class="brand">
+      <img src="./img/logo.png" alt="Gtrack Logo">
+    </div>
+  </header>
+
+  <div class="login-wrapper">
+    <div class="card" style="width:350px;">
+      <h2>Login</h2>
+      <div id="login-alert"></div>
+      <label>Username</label>
+      <input type="text" id="username" placeholder="Username">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Password">
+      <button class="btn" style="width:100%;" onclick="login()">Login</button>
+      <p style="font-size:13px;margin-top:10px;color:gray">Demo: <b>CodersBay</b> / <b>cbpw123</b></p>
+    </div>
+  </div>
+
+  <footer>© Gtrack — Predictive Inventory for Gastronomy</footer>
+
+  <script>
+    function login() {
+      const u = document.getElementById('username').value.trim();
+      const p = document.getElementById('password').value;
+      const alertBox = document.getElementById('login-alert');
+      alertBox.innerHTML = '';
+
+      if (u === 'CodersBay' && p === 'cbpw123') {
+        localStorage.setItem('loggedIn', 'true');
+        window.location.href = './pages/home.html';
+      } else {
+        alertBox.innerHTML = '<div class="alert error">Invalid username or password.</div>';
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gtrack Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body onload="checkLogin()">
+ 
+</div>
+  <header>
+    <div class="brand">
+      <img src="../img/logo.png" alt="Gtrack Logo">
+    </div>
+     <nav class="dropdown-nav">
+    <button onclick="toggleDropdown()" class="dropdown-button">☰</button>
+    <div id="dropdown-content" class="dropdown-content">
+      <a href="home.html" >Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="pricing.html">Pricing</a>
+       <a href="../index.html">Log Out</a>
+   </div>
+  </nav>
+
+  <script src="script.js"></script>
+  </header>
+
+   <section class="hero">
+    <div class="hero-text">
+      <h1>Gtrack Ihre smarte Gastronmanagement Lösung</h1>
+      <p>
+        Gtrack ist die smarte Datenmanagement-Lösung für die Gastronomie, die den gesamten Betriebsablauf effizient unterstützt. 
+        Von der automatisierten Bestellabwicklung bei Lieferanten über die präzise Analyse von Gewinnmargen bis hin zur datenbasierten
+        Optimierung von Menüs Gtrack bündelt alle wichtigen Funktionen in einer Plattform.
+        Dank intelligenter Analysen und automatisierter Prozesse können Gastronomen ihre
+        Bestände optimieren, Verschwendung reduzieren und die Profitabilität nachhaltig steigern
+         alles in Echtzeit und auf einen Blick.
+      </p>
+      <a href="../pages/pricing.html" class="cta">Jetzt starten</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80" alt="Küchenplanung" />
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Unsere Hauptfunktionen</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <h3>Datengetriebene Gewinnmargen-Analyse</h3>
+        <p>Übersichtliche Auswertung der Rentabilität von Gerichten
+          Empfehlungen zur Menü-Optimierung basierend auf Kosten und Umsatz
+        </p>
+      </div>
+      <div class="feature">
+        <h3>Automatisierte Bestellabwicklung</h3>
+        <p>Intelligente Prognosen basierend auf Absatzdaten
+          Automatische Lieferantenbestellungen zur Vermeidung von Engpässen
+        </p>
+      </div>
+      <div class="feature">
+        <h3>Intelligentes Zutaten-Clustering</h3>
+        <p>Gruppierung von Zutaten für effizientes Inventar
+          Minimierung von Lagerkosten durch optimierte Lagerhaltung
+        </p>
+      </div>
+      <div class="feature">
+        <h3>Handlungs-Empfehlungen</h3>
+        <p>Konkrete Tipps für Bestellmengen, Menüanpassungen und Preisgestaltung
+          Entscheidungen auf Basis echter Daten, nicht nur Bauchgefühl
+        </p>
+      </div>
+        <div class="feature">
+        <h3>Echtzeit-Dashboard</h3>
+        <p>Verkaufsstatistiken und Lagerbestände auf einen Blick
+          Sofortige Übersicht über Trends, Engpässe und Chancen
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>© Gtrack — Predictive Inventory for Gastronomy</footer>
+
+  <script>
+    function checkLogin() {
+      if (!localStorage.getItem('loggedIn')) {
+        window.location.href = 'login.html';
+      }
+    }
+  </script>
+</body>
+</html>
